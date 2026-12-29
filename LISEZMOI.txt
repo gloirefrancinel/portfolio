@@ -1,0 +1,6 @@
+config.js            : nom, contact, date, certifications, compétences, langues
+config-projets.js    : projets (carte + page de détail)
+config-stages.js     : stages effectués (page Expériences)
+config-formations.js : formations
+Champ vide = masqué. Un modèle à copier est en haut de chaque fichier.
+Hébergement : envoyer tout le contenu du dossier (GitHub Pages, Netlify...).

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Profil · Portfolio Réseaux et Sécurité</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+ <div class="wrap"><a class="brand" href="index.html" id="brand">Portfolio</a><nav aria-label="Pages"><a href="index.html" aria-current="page">Profil</a><a href="projets.html">Projets</a><a href="competences.html">Compétences</a><a href="experiences.html">Expériences</a><a href="formation.html">Formation</a><a href="contact.html">Contact</a></nav></div>
+ <div id="prog"></div>
+</header>
+<main class="wrap">
+<section id="profil">
+<div class="hero">
+ <div>
+  <h1><span id="name">Votre Nom</span><br><span id="titre" class="titre-h1"></span></h1>
+  <p class="role" id="role"></p>
+  <p id="presentation"></p>
+  <p><strong>Date de disponibilité : <span id="dispo">1er mars 2027</span></strong></p>
+  <div class="cta"><a class="btn main" href="projets.html">Voir mes projets</a><a class="btn" href="contact.html">Me contacter</a></div>
+ </div>
+</div>
+ <div class="facts" id="facts">
+  <div><b id="days">…</b><small id="daysl">jours avant ma disponibilité</small></div>
+ </div>
+ <div id="stages">
+  <h2>Stages recherchés</h2>
+  <div class="stages" id="stages-liste"></div>
+ </div>
+</section>
+<div class="hero" id="accueil">
+ <div class="net">
+  <h2>Mon architecture réseau sécurisée</h2>
+  <p class="sub" style="margin-bottom:12px">Cliquez sur un équipement pour le joindre, ou sur un lien pour le couper.</p>
+  
+  <div class="cta" id="certs" role="group" aria-label="Mettre en évidence une certification" style="margin:0 0 10px"></div>
+  <div class="scroll"><svg id="topo" viewBox="0 0 1500 1075" role="group" aria-label="Architecture réseau interactive"></svg></div>
+  <p class="status" id="status" aria-live="polite"></p>
+  <p id="info" aria-live="polite">Sélectionnez un équipement.</p>
+  <div class="cta" style="margin:0"><button class="btn" id="cut">Couper un lien actif</button><button class="btn" id="heal">Rétablir le réseau</button></div>
+ </div>
+</div>
+
+<section id="terminal">
+ <h2>Interrogez mon terminal</h2>
+ <div class="chips" id="cmds"></div>
+ <div class="term"><div class="out" id="out" aria-live="polite"></div>
+  <form id="tf"><label class="c" for="cmd" id="ps1">$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="tapez help"></form></div>
+</section>
+<div class="pager"><a class="btn" href="projets.html">Projets <span class="hand" aria-hidden="true">👉</span></a></div>
+</main>
+<footer><div class="wrap">Portfolio · Réseaux et sécurité informatique · 2026</div></footer>
+<script src="config.js"></script>
+<script src="config-projets.js"></script>
+<script src="config-stages.js"></script>
+<script src="config-formations.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/render.js"></script>
+<script src="assets/net.js"></script>
+<script src="assets/term.js"></script>
+</body>
+</html>
