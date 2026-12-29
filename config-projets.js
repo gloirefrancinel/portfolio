@@ -154,6 +154,7 @@ CONFIG.projets = [
     note: "Limites constatées : le Wi-Fi peut ne plus fonctionner avec le noyau compilé. La configuration retenue utilise le pilote de stockage vfs, sans bridge ni règles iptables.",
     liens: [
       {texte: "Voir le code sur Git", url: "https://github.com/GloryFrancy/Samsung/blob/main/SamSungA34.md"},
+      {texte: "Voir le resultat", url: "assets/samsung.png"},
     ]
   },
   {
