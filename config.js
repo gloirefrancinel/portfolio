@@ -49,6 +49,8 @@ const CONFIG = {
         {"texte": "Voir le badge", "url": "https://openbadgefactory.com/obv3/credentials/d2a4ed9e4407aa5b36a7377db71d8b5914261b4f"},
         {"texte": "Voir les labs & notes", "url": "https://github.com/GloryFrancy/ComputerNetworkSecurity-MOOC"}
     ]},
+
+    {"nom": "CCNP ENARSI", "organisme": "Cisco", "date": "", "en_cours": true, "image": "assets/certifs/enarsi.png", "lien": ""},
     
     
     {"nom": "Certified Kubernetes Administrator", "organisme": "CNCF / Linux Foundation", "date": "", "en_cours": true, "image": "assets/certifs/cka.png", "lien": ""}
